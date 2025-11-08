@@ -1,0 +1,58 @@
+.footerContainer {
+  /* width: 100%; */
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 20px 40px;
+  background-color: #fff;
+  border: none;
+   position: fixed;
+  bottom: 0;
+  left: 18%;
+  right:10px;
+  /* width:83%; */
+  z-index: 499;
+}
+
+
+.center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap:10px;
+}
+
+.right {
+  position: absolute;
+  right: 40px;
+}
+
+.skipButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #3425ff;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.skipIcon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  margin-top: 2px; /* ✅ adjust icon vertical alignment */
+}
+
+.skipText {
+  text-decoration: underline;
+  text-underline-offset: 3px; /* ✅ make underline lower */
+}
+
+.skipButton:hover .skipText {
+  color: #271ac7;
+}
+
+
